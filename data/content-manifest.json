@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
-  "latestVersion": "7.4.1-content-143",
-  "updatedAt": "2026-10-27",
-  "summary": "新增133–143共11篇文章，并补充116、120、123、125、128、131。",
+  "latestVersion": "7.4.1-content-164",
+  "updatedAt": "2026-12-03",
+  "summary": "新增144–164共21条，并按实际基线补充既有条目。",
   "updates": [
     {
       "id": "content-121-132",
@@ -19,6 +19,14 @@
       "packageUrl": "./updates/7.4.1-content-143.json",
       "sha256": "366bbed50270fda6a8f04d99077a074a3e14ddea3fd1e9bdaca54191d5d2db66",
       "summary": "新增133–143共11篇文章，并补充116、120、123、125、128、131。"
+    },
+    {
+      "id": "content-144-164",
+      "fromVersion": "7.4.1-content-143",
+      "toVersion": "7.4.1-content-164",
+      "packageUrl": "./updates/7.4.1-content-164.json",
+      "sha256": "99e55788d33ee14566901956689fa16e305f0728f2a9534336b2703f4a0bc202",
+      "summary": "新增144–164共21条；按基线去重补充相关既有条目。"
     }
   ]
 }
